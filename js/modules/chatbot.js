@@ -29,7 +29,7 @@
         },
         {
             test: /project|projects|case\s*study|work|portfolio|built|builds/i,
-            text: 'Featured work:<br>1) Smart Resource Conservation in Home Appliance: AI-oriented monitoring and prediction to reduce water and energy wastage.<br>2) Travelling Salesman Problem Visualizer: Implemented Brute Force, Greedy, and Dynamic Programming (Held-Karp) comparisons.<br>3) Foundations and Data Structures Portfolio Track: Hands-on C, C++, Java, and core data structures practice.<br>Links are available in the Projects section.<br><a href="#projects">Go to Projects</a> | <a href="#case-study">Go to Case Study</a>'
+            text: 'Featured work:<br>1) Smart Resource Conservation in Home Appliance: AI-oriented monitoring and prediction to reduce water and energy wastage.<br>2) Travelling Salesman Problem Visualizer: Implemented Brute Force, Greedy, and Dynamic Programming (Held-Karp) comparisons.<br>Links are available in the Projects section.<br><a href="#projects">Go to Projects</a> | <a href="#case-study">Go to Case Study</a>'
         },
         {
             test: /experience|training|internship\s+experience|foundation|data\s*structure/i,
@@ -41,7 +41,7 @@
         },
         {
             test: /certification|certificate|certificates?/i,
-            text: 'Certifications include:<br>1) Master Generative AI & Generative AI Tools (Infosys).<br>2) Basic Python towards ML/AI (CSE PATHSHALA).<br>3) AI Internship Certificate (Interns Elite).<br>4) Foundations and Data Structures track certificate.<br>Certificate links are listed in the Certifications section.<br><a href="#certifications">Go to Certifications</a>'
+            text: 'Certifications include:<br>1) Master Generative AI & Generative AI Tools (Infosys).<br>2) Basic Python towards ML/AI (CSE PATHSHALA).<br>3) AI Internship Certificate (Interns Elite).<br>4) Foundations and Data Structures Portfolio Track (LPU).<br>Certificate links are listed in the Certifications section.<br><a href="#certifications">Go to Certifications</a>'
         },
         {
             test: /education|college|university|study|academic/i,
