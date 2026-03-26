@@ -1,10 +1,12 @@
 # Personal Portfolio
 
-Modern, responsive portfolio website with dark/light mode.
+Modern, responsive portfolio website for Sasibhushan Reddy.
 
-## 🔗 [Live Demo](https://naveenportfolio23.vercel.app/)
+## Live Demo
 
-## ✨ Features
+Deploy this project through GitHub Pages or your preferred hosting platform.
+
+## Features
 
 - Responsive design (mobile-first)
 - Dark/Light theme toggle
@@ -12,18 +14,18 @@ Modern, responsive portfolio website with dark/light mode.
 - Smooth scroll animations
 - Contact form integration
 
-## 🛠️ Tech Stack
+## Tech Stack
 
-HTML5 • CSS3 • JavaScript • Particles.js • Font Awesome
+HTML5, CSS3, JavaScript, Particles.js, Font Awesome
 
-## 🚀 Quick Start
+## Quick Start
 
 ```bash
-git clone https://github.com/Naveen2-G/naveen-portfolio.git
-cd naveen-portfolio
+git clone https://github.com/sasibhushanreddy/Personal_Portfolio-sasi.git
+cd Personal_Portfolio-sasi
 # Open index.html in browser
 ```
 
-## 👤 Author
+## Author
 
-**Naveen Kumar** — [LinkedIn](https://www.linkedin.com/in/naveen53/) • [GitHub](https://github.com/Naveen2-G)
+Sasibhushan Reddy - [LinkedIn](https://www.linkedin.com/in/sasi-bhushan/) - [GitHub](https://github.com/sasibhushanreddy)

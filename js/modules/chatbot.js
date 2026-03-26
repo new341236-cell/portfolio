@@ -13,65 +13,63 @@
     }
 
     const quickActionButtons = panel.querySelectorAll('.chatbot-quick-actions button');
-    const botReplyQueue = [];
-    let isBotTyping = false;
 
     const botReplies = [
         {
-            test: /who\s+is\s+naveen|about\s+naveen|about\s+me|about\s+yourself|tell\s+me\s+about\s+(naveen|you)|introduce\s+(naveen|yourself)|profile\s+summary/i,
-            text: 'Naveen Kumar is a Computer Science student and aspiring Java Developer and Full Stack Web Developer. He builds scalable, user-focused applications using Java, React, Node.js, Express.js, MySQL, and MongoDB. He is passionate about clean code, real-world problem solving, and collaborative development, and is currently open to internships, entry-level, and full-time opportunities.<br><a href="#home">Go to Home</a> | <a href="#contact">Go to Contact</a>'
+            test: /who\s+is\s+(sasi|sasibhushan)|about\s+(sasi|sasibhushan)|about\s+me|about\s+yourself|tell\s+me\s+about\s+(sasi|sasibhushan|you)|introduce\s+(sasi|yourself)|profile\s+summary/i,
+            text: 'Sasibhushan Reddy is a Computer Science and Engineering student at Lovely Professional University. He works with Java, Python, JavaScript, React.js, Node.js, MySQL, and AI/ML concepts to build practical and efficient solutions.<br><a href="#home">Go to Home</a> | <a href="#contact">Go to Contact</a>'
         },
         {
             test: /opportunit|open\s+to\s+work|hire|job|role|position|available/i,
-            text: 'Naveen is actively open to internships, entry-level, and full-time roles in Java Development and Full Stack Web Development. He is flexible for remote, hybrid, and on-site opportunities based on role fit and project impact.<br><a href="#contact">Go to Contact</a> | <a href="#experience">Go to Experience</a>'
+            text: 'Sasi is actively open to internships and full-time opportunities in software development and AI-enabled solution building. He is open to collaboration and practical project-driven roles.<br><a href="#contact">Go to Contact</a> | <a href="#experience">Go to Experience</a>'
         },
         {
             test: /skills|tech|stack|technology|tools|competenc/i,
-            text: 'Skills summary:<br>1) Languages: Java, C++, Python, JavaScript.<br>2) Full Stack: React, Node.js, Express.js, PHP, HTML, CSS.<br>3) Databases: MySQL, MongoDB.<br>4) Tools: Git, GitHub, VS Code, Eclipse, Postman, AWS.<br>5) Core strengths: OOP in Java, JDBC, role-based access control, CRUD workflows.<br><a href="#skills">Go to Skills</a>'
+            text: 'Skills summary:<br>1) Languages: Java, C, C++, Python, JavaScript.<br>2) Frameworks: React.js, Node.js, PyTorch.<br>3) Database: MySQL.<br>4) Core strengths: Data Structures and Algorithms, OOP, AI/ML concepts, modular problem solving.<br>5) Soft skills: Analytical thinking, creativity, teamwork, adaptability.<br><a href="#skills">Go to Skills</a>'
         },
         {
             test: /project|projects|case\s*study|work|portfolio|built|builds/i,
-            text: 'Featured projects:<br>1) Music School Management System (MERN): Student enrollment, scheduling, teacher assignment, performance tracking, and role-based dashboards.<br>2) Movie Ticket Booking System (PHP/MySQL): Movie browsing, showtime booking, secure authentication, seat selection, and admin CRUD management.<br>3) Student Tracker (LPU Grading): CGPA calculator, CGPA predictor, and attendance tracking for semester planning.<br>4) Number Guessing Game (JavaFX): Interactive Java desktop game with scoring and retry flow.<br>GitHub project links are available in the Projects section.<br><a href="#projects">Go to Projects</a> | <a href="#case-study">Go to Case Study</a>'
+            text: 'Featured work:<br>1) Smart Resource Conservation in Home Appliance: AI-oriented monitoring and prediction to reduce water and energy wastage.<br>2) Travelling Salesman Problem Visualizer: Implemented Brute Force, Greedy, and Dynamic Programming (Held-Karp) comparisons.<br>3) Foundations and Data Structures Portfolio Track: Hands-on C, C++, Java, and core data structures practice.<br>Links are available in the Projects section.<br><a href="#projects">Go to Projects</a> | <a href="#case-study">Go to Case Study</a>'
         },
         {
-            test: /experience|training|internship\s+experience|board\s+infinity/i,
-            text: 'Experience and training:<br>Naveen completed Java Developer Core to Advanced training at Board Infinity (July 2025). The training covered Core Java, OOP, Collections, Exception Handling, Multithreading, File I/O, and JDBC, with mini applications for hands-on debugging and modular design practice.<br><a href="#experience">Go to Experience</a>'
+            test: /experience|training|internship\s+experience|foundation|data\s*structure/i,
+            text: 'Experience and training:<br>1) Foundations and Data Structure training in C, C++, and Java (July 2025), covering programming fundamentals, memory concepts, OOP, and key structures including arrays, linked lists, stacks, queues, trees, graphs, and hashing.<br>2) Artificial Intelligence Internship Work (Interns Elite) with practical AI workflow exposure, implementation-oriented tasks, and real-world problem-solving focus.<br><a href="#experience">Go to Experience</a>'
         },
         {
             test: /achievement|highlights?|accomplish/i,
-            text: 'Highlights:<br>1) Completed structured Java training with practical implementation.<br>2) Delivered full stack projects with role-based workflows (MERN and PHP/MySQL).<br>3) Contributed to community activities and continuous upskilling through web development and AI webinars.<br><a href="#achievements">Go to Highlights</a>'
+            text: 'Highlights:<br>1) Completed structured foundational training in C, C++, Java, and data structures.<br>2) Built intelligent and algorithmic projects focused on optimization and practical outcomes.<br>3) Volunteered in welfare activities and continuously upskilled through AI and web development webinars.<br><a href="#achievements">Go to Highlights</a>'
         },
         {
             test: /certification|certificate|certificates?/i,
-            text: 'Certifications include:<br>1) Java Developer Core to Advanced (Board Infinity).<br>2) Computer Communications Specialization (Coursera).<br>3) Master Generative AI and Generative AI Tools (Udemy).<br>4) Basic Python towards ML/AI (CSE Pathshala).<br>Certificate links are listed in the Certifications section.<br><a href="#certifications">Go to Certifications</a>'
+            text: 'Certifications include:<br>1) Master Generative AI & Generative AI Tools (Infosys).<br>2) Basic Python towards ML/AI (CSE PATHSHALA).<br>3) AI Internship Certificate (Interns Elite).<br>4) Foundations and Data Structures track certificate.<br>Certificate links are listed in the Certifications section.<br><a href="#certifications">Go to Certifications</a>'
         },
         {
             test: /education|college|university|study|academic/i,
-            text: 'Education summary:<br>1) B.Tech in Computer Science, Lovely Professional University (since Aug 2023), CGPA: 7.28/10.<br>2) Intermediate, Sri Chaitanya Junior College, 96%.<br>3) Matriculation, Bheeram Sreedhar Reddy International School, 77%.<br><a href="#education">Go to Education</a>'
+            text: 'Education summary:<br>1) B.Tech in Computer Science and Engineering, Lovely Professional University, CGPA: 6.75.<br>2) Intermediate, Narayana Junior College, 91%.<br>3) Matriculation, Zilla Parishad High School, 99.1%.<br><a href="#education">Go to Education</a>'
         },
         {
             test: /learning\s+now|currently\s+learning|learning/i,
-            text: 'Currently learning: Spring Boot, System Design, and GenAI API integration patterns, with a focus on scalable backend architecture and production-ready application design.<br><a href="#learning-now">Go to Learning Now</a>'
+            text: 'Currently learning: advanced algorithmic optimization, AI-driven automation patterns, and practical engineering approaches for production-ready solutions.<br><a href="#learning-now">Go to Learning Now</a>'
         },
         {
             test: /resume|cv|download/i,
-            text: 'You can download the latest resume here: <a href="assets/documents/NaveenKumarCV.pdf" target="_blank" rel="noopener noreferrer">Download CV</a>.'
+            text: 'You can download the latest resume here: <a href="assets/documents/SasiUpdatedCV 3.pdf" target="_blank" rel="noopener noreferrer">Download CV</a>.'
         },
         {
             test: /contact|email|phone|reach|connect|linkedin|github/i,
-            text: 'Contact details:<br>Email: <a href="mailto:naveengudela7@gmail.com">naveengudela7@gmail.com</a><br>Phone: <a href="tel:+919346226686">+91 93462 26686</a><br>LinkedIn: <a href="https://www.linkedin.com/in/naveen53/" target="_blank" rel="noopener noreferrer">naveen53</a><br>GitHub: <a href="https://github.com/Naveen2-G" target="_blank" rel="noopener noreferrer">Naveen2-G</a><br><a href="#contact">Go to Contact</a>'
+            text: 'Contact details:<br>Email: <a href="mailto:sasibhushanreddy098@gmail.com">sasibhushanreddy098@gmail.com</a><br>Phone: <a href="tel:+917013445218">+91 70134 45218</a><br>LinkedIn: <a href="https://www.linkedin.com/in/sasi-bhushan/" target="_blank" rel="noopener noreferrer">sasi-bhushan</a><br>GitHub: <a href="https://github.com/sasibhushanreddy" target="_blank" rel="noopener noreferrer">sasibhushanreddy</a><br><a href="#contact">Go to Contact</a>'
         },
         {
             test: /location|based|where/i,
-            text: 'Naveen is based in India and open to remote, hybrid, and on-site opportunities depending on project scope and role requirements.'
+            text: 'Sasi is based in India and open to practical project collaborations and career opportunities.'
         },
         {
             test: /hello|hi|hey/i,
-            text: 'Hi! I am Naveen Assistant. Ask me about projects, skills, opportunities, experience, certifications, education, resume, or contact details.'
+            text: 'Hi! I am Sasi Assistant. Ask me about projects, skills, opportunities, experience, certifications, education, resume, or contact details.'
         }
     ];
 
-    const fallbackReply = 'I can help with detailed summaries from every section. Try asking: "Who is Naveen?", "Explain projects", "What opportunities is he looking for?", "Tell me about skills", "Show education", or "How can I contact him?"<br>Quick links: <a href="#projects">Projects</a> | <a href="#skills">Skills</a> | <a href="#experience">Experience</a> | <a href="#contact">Contact</a>';
+    const fallbackReply = 'I can help with detailed summaries from every section. Try asking: "Who is Sasi?", "Explain projects", "What opportunities is he looking for?", "Tell me about skills", "Show education", or "How can I contact him?"<br>Quick links: <a href="#projects">Projects</a> | <a href="#skills">Skills</a> | <a href="#experience">Experience</a> | <a href="#contact">Contact</a>';
 
     function escapeHtml(text) {
         return text
@@ -98,53 +96,6 @@
 
         messages.appendChild(bubble);
         scrollToBottom();
-        return bubble;
-    }
-
-    function toPlainText(htmlContent) {
-        const parser = document.createElement('div');
-        parser.innerHTML = htmlContent.replace(/<br\s*\/?>/gi, '\n');
-        return (parser.textContent || parser.innerText || '').trim();
-    }
-
-    function typeBotReply(replyHtml) {
-        const typingBubble = createMessage('', 'bot', false);
-        const plainText = toPlainText(replyHtml);
-        const typingSpeed = 16;
-        const chunkSize = 2;
-        let charIndex = 0;
-
-        const stream = () => {
-            if (charIndex < plainText.length) {
-                charIndex = Math.min(charIndex + chunkSize, plainText.length);
-                typingBubble.textContent = plainText.slice(0, charIndex);
-                scrollToBottom();
-                window.setTimeout(stream, typingSpeed);
-                return;
-            }
-
-            typingBubble.innerHTML = replyHtml;
-            scrollToBottom();
-            isBotTyping = false;
-            processBotQueue();
-        };
-
-        stream();
-    }
-
-    function processBotQueue() {
-        if (isBotTyping || botReplyQueue.length === 0) {
-            return;
-        }
-
-        isBotTyping = true;
-        const nextReply = botReplyQueue.shift();
-        typeBotReply(nextReply);
-    }
-
-    function enqueueBotReply(replyHtml) {
-        botReplyQueue.push(replyHtml);
-        processBotQueue();
     }
 
     function getReply(userText) {
@@ -166,7 +117,7 @@
         createMessage(escapeHtml(trimmed), 'user', false);
 
         window.setTimeout(() => {
-            enqueueBotReply(getReply(trimmed));
+            createMessage(getReply(trimmed), 'bot', true);
         }, 260);
     }
 
@@ -234,5 +185,5 @@
         }
     });
 
-    createMessage('Hi, I am your portfolio assistant. Ask me anything about Naveen\'s profile.', 'bot', false);
+    createMessage('Hi, I am your portfolio assistant. Ask me anything about Sasi\'s profile.', 'bot', false);
 })();

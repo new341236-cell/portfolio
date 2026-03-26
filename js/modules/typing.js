@@ -5,8 +5,8 @@ const heroRoleElement = document.querySelector('.hero-role');
 if (heroRoleElement) {
     const roles = [
         'Java Developer',
-        'Full Stack Web Developer',
-        'MERN Stack Developer'
+        'Python Developer',
+        'AI/ML Enthusiast'
     ];
 
     const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;

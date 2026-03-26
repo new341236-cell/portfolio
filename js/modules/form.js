@@ -66,7 +66,7 @@ contactForm.addEventListener('submit', async function(e) {
 
 // Copy email to clipboard
 function copyEmail() {
-    const email = 'naveengudela7@gmail.com';
+    const email = 'sasibhushanreddy098@gmail.com';
     const toast = document.getElementById('copyToast');
     
     navigator.clipboard.writeText(email).then(() => {

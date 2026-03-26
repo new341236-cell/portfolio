@@ -1,6 +1,6 @@
-# Robots.txt for Naveen Kumar Portfolio
+# Robots.txt for Sasibhushan Reddy Portfolio
 User-agent: *
 Allow: /
 
 # Sitemap location
-Sitemap: https://naveen2-g.github.io/Personal_Portfolio/sitemap.xml
+Sitemap: https://sasibhushanreddy.github.io/Personal_Portfolio-sasi/sitemap.xml

@@ -1,5 +1,5 @@
 /* ===== MAIN JAVASCRIPT ===== */
-/* Author: Naveen Kumar */
+/* Author: Sasibhushan Reddy */
 /* Loads all JS modules */
 
 // Note: Scripts are loaded via HTML script tags for browser compatibility

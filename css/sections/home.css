@@ -48,6 +48,8 @@
     animation: float-up 1s ease-out;
     letter-spacing: -0.04em;
     line-height: 1.1;
+    white-space: nowrap;
+    overflow-wrap: normal;
     filter: none;
 }
 
